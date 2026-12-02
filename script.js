@@ -16,7 +16,7 @@ const produtos = [
     preco: 3000,
     duracao: "30 minutos",
     descricao: "Uma apresentação dinâmica para eventos corporativos e intervalos.",
-    imagem: "imagens/snv-pkts.JPG",
+    imagem: "imagens/snv-3.JPG", 
     categoria: "Show compacto",
     destaque: false,
     classe: "pocket-show",
