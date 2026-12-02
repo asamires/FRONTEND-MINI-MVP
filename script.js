@@ -27,7 +27,7 @@ const produtos = [
     preco: 599.99,
     duracao: "15 minutos",
     descricao: "Participação especial para colegas artistas em shows e projetos audiovisuais.",
-    imagem: "imagens/snv-pe.JPG",
+    imagem: "imagens/snv-2.JPG",
     categoria: "Participação em shows",
     destaque: false,
     classe: "participacao",
