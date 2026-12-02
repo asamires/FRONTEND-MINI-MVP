@@ -113,7 +113,7 @@ function abrirModal(produto) {
   // Link personalizado para orçamento
   const botaoOrcamento = document.getElementById("modal-botao");
 
-  const telefone = "5579999999999"; // Substitua pelo WhatsApp real
+  const telefone = "5579996780470"; 
 
   const mensagem = `Olá! Tenho interesse no serviço ${produto.nome} da Supernova. Gostaria de solicitar um orçamento.`;
 
